@@ -15,10 +15,6 @@ Full stack application for manage contact. User can register & login, create con
 
 Laravel, Vue.js, MySQL
 
-## API Specification
-
-Look at docs directory, there are specifications for all API
-
 ## Project Setup
 
 ```bash
